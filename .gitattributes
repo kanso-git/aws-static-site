@@ -1,0 +1,61 @@
+# =====================================================================
+# 🌍 Git Attributes for Terraform + AWS Static Website Project
+# ---------------------------------------------------------------------
+# This file standardizes line endings, improves diffs, and ensures
+# correct handling of text, binaries, and Terraform files.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 🔧 Line ending normalization
+# ---------------------------------------------------------------------
+# Always use LF (Unix style) line endings in the repo, regardless of OS.
+# Git will convert to CRLF on Windows checkout if needed.
+# ---------------------------------------------------------------------
+* text=auto eol=lf
+
+# ---------------------------------------------------------------------
+# 🧱 Terraform and configuration files
+# ---------------------------------------------------------------------
+*.tf        text diff=terraform
+*.tfvars    text diff=terraform
+*.tfbackend text diff=terraform
+*.hcl       text diff=terraform
+*.json      text
+
+# ---------------------------------------------------------------------
+# 💻 Scripts and configuration
+# ---------------------------------------------------------------------
+*.sh        text eol=lf
+*.bash      text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+
+# ---------------------------------------------------------------------
+# 🌐 Web content
+# ---------------------------------------------------------------------
+*.html      text
+*.css       text
+*.js        text
+*.md        text diff=markdown
+*.svg       text
+*.xml       text
+
+# ---------------------------------------------------------------------
+# 🖼️ Binary and media assets (no diff)
+# ---------------------------------------------------------------------
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.webp      binary
+*.ico       binary
+*.zip       binary
+*.tar.gz    binary
+*.pdf       binary
+
+# ---------------------------------------------------------------------
+# 🧪 Miscellaneous
+# ---------------------------------------------------------------------
+*.log       text
+*.txt       text
+*.csv       text

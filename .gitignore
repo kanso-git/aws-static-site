@@ -1,0 +1,77 @@
+# =====================================================================
+# 🌍 Terraform + AWS Static Website Project
+# ---------------------------------------------------------------------
+# This .gitignore ensures sensitive data, local caches, and environment
+# files are never committed to version control.
+# =====================================================================
+
+# ---------------------------------------------------------------------
+# 🧱 Terraform files
+# ---------------------------------------------------------------------
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local Terraform configuration files (e.g., backend info)
+backend.conf
+terraform.tfvars
+
+tfplan
+
+# Hidden directories for Terraform internal use
+.terraform/
+.terraform.lock.hcl
+
+# ---------------------------------------------------------------------
+# 🪣 AWS and credentials
+# ---------------------------------------------------------------------
+# Never commit any AWS CLI credentials or local profiles
+.aws/
+*.pem
+*.key
+
+# ---------------------------------------------------------------------
+# 🧑‍💻 Editor / IDE
+# ---------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# ---------------------------------------------------------------------
+# 🧰 OS-generated files
+# ---------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------
+# 📁 Build / temporary artifacts
+# ---------------------------------------------------------------------
+*.zip
+*.tar.gz
+*.log
+*.tmp
+
+
+# ---------------------------------------------------------------------
+# 💾 Local HTML output folder backups
+# ---------------------------------------------------------------------
+html/*.bak
+html/**/*.bak
+html/**/*.tmp
+html/**/*.*
+html/**
+# ---------------------------------------------------------------------
+# 🧪 Optional: Ignore custom test environments
+# ---------------------------------------------------------------------
+test/
+tmp/
+docs/
